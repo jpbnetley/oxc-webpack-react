@@ -11,9 +11,15 @@ const config: Configuration = {
   module: {
     rules: [
       {
-        test: /.tsx?$/,
-        use: "ts-loader",
+        test: /\.[jt]sx?$/,
         exclude: /node_modules/,
+        use: {
+          loader: "oxc-webpack-loader",
+          options: {
+            // oxc-transform options
+            // https://oxc.rs/docs/guide/usage/transformer.html#features
+          },
+        },
       },
       {
         test: /\.css$/,
