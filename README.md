@@ -10,12 +10,12 @@
 
 2. Install dependencies:
   ```sh
-  npm install
+  pnpm install
   ```
 
 3. Start the development server:
   ```sh
-  npm run start
+  pnpm run start
   ```
 
 ## Project Structure
